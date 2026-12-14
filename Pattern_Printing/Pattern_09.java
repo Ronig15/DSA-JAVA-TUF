@@ -2,7 +2,7 @@ package Pattern_Printing;
 
 import java.util.Scanner;
 
-public class Pattern_9 {
+public class Pattern_09 {
     private static  void sol(int n){
         for (int i = 1;i<=n;i++){
             for(int j = n-i ;j>0;j--){

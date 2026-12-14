@@ -2,10 +2,13 @@ package Pattern_Printing;
 
 import java.util.Scanner;
 
-public class Pattern_5 {
+public class Pattern_07 {
     private static  void sol(int n){
-        for (int i = n;i>0;i--){
-            for(int j = 1;j<=i;j++){
+        for (int i = 1;i<=n;i++){
+            for(int j = n-i ;j>0;j--){
+                System.out.print("  ");
+            }
+            for(int k = 0;k<2*i-1;k++){
                 System.out.print("* ");
             }
             System.out.println();
